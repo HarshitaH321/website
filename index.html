@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FreshMart - Fresh Fruits & Vegetables</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">🍎 FreshMart</div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="products.html">Shop</a></li>
+                <li><a href="login.html">Login</a></li>
+                <li class="cart-icon">
+                    <a href="#cart">🛒 Cart <span class="cart-count">0</span></a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Welcome to FreshMart</h1>
+            <p>Fresh, Organic Fruits & Vegetables Delivered to Your Door</p>
+            <a href="products.html" class="btn btn-primary">Shop Now</a>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="featured">
+        <h2>Featured Products</h2>
+        <div class="products-grid">
+            <div class="product-card">
+                <div class="product-image">🍎</div>
+                <h3>Red Apples</h3>
+                <p class="price">$4.99</p>
+                <p class="description">Fresh, crispy red apples per kg</p>
+                <button class="btn btn-secondary" onclick="addToCart('Red Apples', 4.99)">Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">🍌</div>
+                <h3>Bananas</h3>
+                <p class="price">$2.99</p>
+                <p class="description">Sweet and ripe bananas per bunch</p>
+                <button class="btn btn-secondary" onclick="addToCart('Bananas', 2.99)">Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">🍊</div>
+                <h3>Oranges</h3>
+                <p class="price">$3.99</p>
+                <p class="description">Juicy oranges per kg</p>
+                <button class="btn btn-secondary" onclick="addToCart('Oranges', 3.99)">Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">🍇</div>
+                <h3>Grapes</h3>
+                <p class="price">$5.99</p>
+                <p class="description">Sweet purple grapes per bunch</p>
+                <button class="btn btn-secondary" onclick="addToCart('Grapes', 5.99)">Add to Cart</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about">
+        <h2>Why Choose FreshMart?</h2>
+        <div class="features">
+            <div class="feature">
+                <div class="feature-icon">✅</div>
+                <h3>100% Organic</h3>
+                <p>All products are certified organic</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">🚚</div>
+                <h3>Fast Delivery</h3>
+                <p>Same-day delivery available</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">💰</div>
+                <h3>Best Prices</h3>
+                <p>Competitive prices guaranteed</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 FreshMart. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

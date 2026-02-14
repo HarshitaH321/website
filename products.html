@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products - FreshMart</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">🍎 FreshMart</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html" class="active">Shop</a></li>
+                <li><a href="login.html">Login</a></li>
+                <li class="cart-icon">
+                    <a href="#cart">🛒 Cart <span class="cart-count">0</span></a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Products Section -->
+    <section class="products-section">
+        <h1>Our Products</h1>
+        
+        <!-- Filter Section -->
+        <div class="filter-section">
+            <h3>Filter By:</h3>
+            <button class="filter-btn active" onclick="filterProducts('all')">All Products</button>
+            <button class="filter-btn" onclick="filterProducts('fruits')">Fruits</button>
+            <button class="filter-btn" onclick="filterProducts('vegetables')">Vegetables</button>
+        </div>
+
+        <!-- Products Grid -->
+        <div class="products-grid" id="productsContainer">
+            <!-- Products will be loaded here by JavaScript -->
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 FreshMart. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Initialize products on page load
+        document.addEventListener('DOMContentLoaded', function() {
+            displayProducts(allProducts);
+        });
+    </script>
+</body>
+</html>
